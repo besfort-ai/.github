@@ -7,6 +7,8 @@ Open-source software that lets AI assistants work on your IT. You approve every 
 **For yourself:** you only need the [relay](https://github.com/besfort-ai/relay). It runs on your own computer.<br>
 **For a team:** the relay runs in your network, and you host the server, [besfort](https://github.com/besfort-ai/besfort). [Where each part runs](https://github.com/besfort-ai/besfort#where-each-part-runs)
 
+**Free tools:** [check.besfort.ai](https://check.besfort.ai) (offline config review in your browser) and [tokenmeter.besfort.ai](https://tokenmeter.besfort.ai) (real LLM API prices).
+
 Early version. [What you can connect](https://besfort.ai/devices) and [what it can change](https://besfort.ai/devices#changes)
 
 <sub>All product names and trademarks belong to their owners. Besfort is independent and not affiliated with, endorsed by or sponsored by any company mentioned here.</sub>
