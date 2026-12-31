@@ -1,11 +1,11 @@
-**Connect AI assistants to your IT, with you in control.**
+**Let AI work on your IT infrastructure.**
 
-Open-source software that lets AI assistants work on your IT. You approve every change.
+Connect AI assistants to your IT, with you in control. You approve every change.
 
 ![Somebody asks an AI assistant whether a firewall rule is logged, and its log is off. Told to turn it on, the assistant prepares the change, a person approves it in Besfort, and it is done. An admin pauses all AI access. The audit trail shows the calls.](https://raw.githubusercontent.com/besfort-ai/.github/main/profile/how-it-works.svg)
 
-**For yourself:** you only need the [relay](https://github.com/besfort-ai/relay). It runs on your own computer.<br>
-**For a team:** the relay runs in your network, and you host the server, [besfort](https://github.com/besfort-ai/besfort). [Where each part runs](https://github.com/besfort-ai/besfort#where-each-part-runs)
+**Relay (open source, MIT):** [besfort-ai/besfort](https://github.com/besfort-ai/besfort) runs in your network and connects to your devices.<br>
+**Besfort Cloud:** [besfort.ai](https://besfort.ai) is our private hosted control plane for approvals, sign-in, audit trail, and team governance.
 
 **Free tools:** [check.besfort.ai](https://check.besfort.ai) (offline config review in your browser) and [tokenmeter.besfort.ai](https://tokenmeter.besfort.ai) (real LLM API prices).
 
