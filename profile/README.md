@@ -1,6 +1,6 @@
 **Let AI work on your IT infrastructure.**
 
-Connect AI assistants to your IT, with you in control. You approve every change.
+You approve every change.
 
 ![Somebody asks an AI assistant whether a firewall rule is logged, and its log is off. Told to turn it on, the assistant prepares the change, a person approves it in Besfort, and it is done. An admin pauses all AI access. The audit trail shows the calls.](https://raw.githubusercontent.com/besfort-ai/.github/main/profile/how-it-works.svg)
 
