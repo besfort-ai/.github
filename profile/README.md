@@ -5,7 +5,7 @@ You approve every change.
 ![Somebody asks an AI assistant whether a firewall rule is logged, and its log is off. Told to turn it on, the assistant prepares the change, a person approves it in Besfort, and it is done. An admin pauses all AI access. The audit trail shows the calls.](https://raw.githubusercontent.com/besfort-ai/.github/main/profile/how-it-works.svg)
 
 **Relay (open source, MIT):** [besfort-ai/besfort](https://github.com/besfort-ai/besfort) runs in your network and connects to your devices.<br>
-**Besfort Cloud:** [besfort.ai](https://besfort.ai) is our private hosted control plane for approvals, sign-in, audit trail, and team governance.
+**Besfort Cloud:** Hosted approvals, sign-in, and audit trail (in development; learn more at [besfort.ai](https://besfort.ai)).
 
 **Free tools:** [check.besfort.ai](https://check.besfort.ai) (offline config review in your browser) and [tokenmeter.besfort.ai](https://tokenmeter.besfort.ai) (real LLM API prices).
 
