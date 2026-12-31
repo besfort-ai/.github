@@ -1,106 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" role="img" aria-labelledby="t d">
 <title id="t">How Besfort works</title>
-<desc id="d">Somebody asks an AI assistant whether the firewall rule Guest Internet is logged. Besfort allows the read, the relay in your network asks your devices, and the answer comes back: its log is off. Told to turn it on, the assistant prepares the change. A person reads it in Besfort and approves it, and it is done. An admin can pause all AI access with one button. The audit trail shows the calls.</desc>
+<desc id="d">An AI assistant asks whether the Guest Internet firewall rule is logged. Besfort allows the read through the open-source Relay in your network while credentials stay local. When asked to turn logging on, the assistant prepares the change, a person approves it in Besfort, and every call is recorded in the audit trail.</desc>
 <style>
-@font-face{font-family:BI;font-weight:400 700;src:url(data:font/woff2;base64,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)}@font-face{font-family:BM;font-weight:400 700;src:url(data:font/woff2;base64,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)}
-text{font-family:BI,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-.m{font-family:BM,ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
-#c1,#c2,#c3,#dq,#da,#one-seen,#two-seen,#four-seen,#three-seen,#yes,#off,#hand-seen,#approve,#resume,#r4{opacity:0}
-@media (prefers-reduced-motion:no-preference){
-#c0{display:none}
-@keyframes c1{0.00%{opacity:0}0.38%{opacity:0}1.35%{opacity:1}25.96%{opacity:1}26.92%{opacity:0}100.00%{opacity:0}}
-#c1{animation:c1 26s linear infinite}
-@keyframes c2{0.00%{opacity:0}26.92%{opacity:0}27.88%{opacity:1}68.27%{opacity:1}69.23%{opacity:0}100.00%{opacity:0}}
-#c2{animation:c2 26s linear infinite}
-@keyframes c3{0.00%{opacity:0}69.23%{opacity:0}70.19%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#c3{animation:c3 26s linear infinite}
-@keyframes aq{0.00%{opacity:0}1.54%{opacity:0}2.50%{opacity:1}68.27%{opacity:1}69.23%{opacity:0}100.00%{opacity:0}}
-#aq{animation:aq 26s linear infinite}
-@keyframes aa{0.00%{opacity:0}21.15%{opacity:0}22.12%{opacity:1}68.27%{opacity:1}69.23%{opacity:0}100.00%{opacity:0}}
-#aa{animation:aa 26s linear infinite}
-@keyframes bq{0.00%{opacity:0}28.08%{opacity:0}29.04%{opacity:1}68.27%{opacity:1}69.23%{opacity:0}100.00%{opacity:0}}
-#bq{animation:bq 26s linear infinite}
-@keyframes ba{0.00%{opacity:0}43.08%{opacity:0}44.04%{opacity:1}68.27%{opacity:1}69.23%{opacity:0}100.00%{opacity:0}}
-#ba{animation:ba 26s linear infinite}
-@keyframes bd{0.00%{opacity:0}62.31%{opacity:0}63.27%{opacity:1}68.27%{opacity:1}69.23%{opacity:0}100.00%{opacity:0}}
-#bd{animation:bd 26s linear infinite}
-@keyframes dq{0.00%{opacity:0}77.69%{opacity:0}78.65%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#dq{animation:dq 26s linear infinite}
-@keyframes da{0.00%{opacity:0}86.15%{opacity:0}87.12%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#da{animation:da 26s linear infinite}
-@keyframes one{0.00%{transform:translateX(330px)}4.23%{transform:translateX(330px)}6.92%{transform:translateX(390px)}9.23%{transform:translateX(500px)}11.54%{transform:translateX(574px)}12.69%{transform:translateX(646px)}14.62%{transform:translateX(692px)}16.92%{transform:translateX(692px)}20.77%{transform:translateX(330px)}100.00%{transform:translateX(330px)}}
-#one{animation:one 26s cubic-bezier(.4,0,.3,1) infinite}
-@keyframes one-seen{0.00%{opacity:0}4.23%{opacity:0}4.69%{opacity:1}6.46%{opacity:1}6.92%{opacity:0}9.23%{opacity:0}9.69%{opacity:1}11.08%{opacity:1}11.54%{opacity:0}12.69%{opacity:0}13.15%{opacity:1}14.15%{opacity:1}14.62%{opacity:0}16.92%{opacity:0}17.38%{opacity:1}20.31%{opacity:1}20.77%{opacity:0}100.00%{opacity:0}}
-#one-seen{animation:one-seen 26s linear infinite}
-@keyframes two{0.00%{transform:translateX(330px)}26.54%{transform:translateX(330px)}29.23%{transform:translateX(390px)}31.54%{transform:translateX(500px)}33.85%{transform:translateX(574px)}35.00%{transform:translateX(646px)}36.92%{transform:translateX(692px)}39.23%{transform:translateX(692px)}43.08%{transform:translateX(330px)}100.00%{transform:translateX(330px)}}
-#two{animation:two 26s cubic-bezier(.4,0,.3,1) infinite}
-@keyframes two-seen{0.00%{opacity:0}26.54%{opacity:0}27.00%{opacity:1}28.77%{opacity:1}29.23%{opacity:0}31.54%{opacity:0}32.00%{opacity:1}33.38%{opacity:1}33.85%{opacity:0}35.00%{opacity:0}35.46%{opacity:1}36.46%{opacity:1}36.92%{opacity:0}39.23%{opacity:0}39.69%{opacity:1}42.62%{opacity:1}43.08%{opacity:0}100.00%{opacity:0}}
-#two-seen{animation:two-seen 26s linear infinite}
-@keyframes four{0.00%{transform:translateX(500px)}53.08%{transform:translateX(500px)}55.00%{transform:translateX(574px)}56.15%{transform:translateX(646px)}58.08%{transform:translateX(692px)}58.85%{transform:translateX(692px)}61.92%{transform:translateX(330px)}100.00%{transform:translateX(330px)}}
-#four{animation:four 26s cubic-bezier(.4,0,.3,1) infinite}
-@keyframes four-seen{0.00%{opacity:0}53.08%{opacity:0}53.54%{opacity:1}54.54%{opacity:1}55.00%{opacity:0}56.15%{opacity:0}56.62%{opacity:1}57.62%{opacity:1}58.08%{opacity:0}58.85%{opacity:0}59.31%{opacity:1}61.46%{opacity:1}61.92%{opacity:0}100.00%{opacity:0}}
-#four-seen{animation:four-seen 26s linear infinite}
-@keyframes three{0.00%{transform:translateX(330px)}80.38%{transform:translateX(330px)}82.69%{transform:translateX(378px)}84.23%{transform:translateX(378px)}85.77%{transform:translateX(330px)}100.00%{transform:translateX(330px)}}
-#three{animation:three 26s cubic-bezier(.4,0,.3,1) infinite}
-@keyframes three-seen{0.00%{opacity:0}80.38%{opacity:0}80.85%{opacity:1}85.31%{opacity:1}85.77%{opacity:0}100.00%{opacity:0}}
-#three-seen{animation:three-seen 26s linear infinite}
-@keyframes gate{0.00%{transform:translateX(0px)}82.69%{transform:translateX(0px)}82.96%{transform:translateX(-5px)}83.23%{transform:translateX(5px)}83.50%{transform:translateX(-4px)}83.77%{transform:translateX(3px)}84.08%{transform:translateX(0px)}100.00%{transform:translateX(0px)}}
-#gate{animation:gate 26s linear infinite}
-@keyframes tile{0.00%{fill:#C6F432}74.62%{fill:#C6F432}75.38%{fill:#C9C9C2}98.46%{fill:#C9C9C2}100.00%{fill:#C6F432}}
-#tile{animation:tile 26s linear infinite}
-@keyframes ways{0.00%{opacity:1}74.62%{opacity:1}75.77%{opacity:0.2}98.46%{opacity:0.2}100.00%{opacity:1}}
-#ways{animation:ways 26s linear infinite}
-@keyframes yes{0.00%{opacity:0}7.31%{opacity:0}8.27%{opacity:1}24.42%{opacity:1}25.38%{opacity:0}100.00%{opacity:0}}
-#yes{animation:yes 26s linear infinite}
-@keyframes yes-in{0.00%{transform:scale(.8)}7.31%{transform:scale(.8)}8.15%{transform:scale(1.06)}8.69%{transform:scale(1)}25.38%{transform:scale(1)}100.00%{transform:scale(1)}}
-#yes-in{animation:yes-in 26s linear infinite}
-@keyframes done{0.00%{opacity:0}52.31%{opacity:0}53.27%{opacity:1}67.50%{opacity:1}68.46%{opacity:0}100.00%{opacity:0}}
-#done{animation:done 26s linear infinite}
-@keyframes done-in{0.00%{transform:scale(.8)}52.31%{transform:scale(.8)}53.15%{transform:scale(1.06)}53.69%{transform:scale(1)}68.46%{transform:scale(1)}100.00%{transform:scale(1)}}
-#done-in{animation:done-in 26s linear infinite}
-@keyframes off{0.00%{opacity:0}75.00%{opacity:0}75.96%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#off{animation:off 26s linear infinite}
-@keyframes off-in{0.00%{transform:scale(.8)}75.00%{transform:scale(.8)}75.85%{transform:scale(1.06)}76.38%{transform:scale(1)}98.46%{transform:scale(1)}100.00%{transform:scale(1)}}
-#off-in{animation:off-in 26s linear infinite}
-@keyframes press{0.00%{transform:scale(1)}51.15%{transform:scale(1)}51.54%{transform:scale(0.93)}52.31%{transform:scale(1)}74.04%{transform:scale(1)}74.42%{transform:scale(0.93)}75.19%{transform:scale(1)}100.00%{transform:scale(1)}}
-#press{animation:press 26s linear infinite}
-@keyframes hand{0.00%{transform:translate(560px,330px)}47.69%{transform:translate(560px,330px)}50.77%{transform:translate(496px,262px)}54.62%{transform:translate(496px,262px)}55.00%{transform:translate(560px,330px)}70.77%{transform:translate(560px,330px)}73.65%{transform:translate(496px,262px)}100.00%{transform:translate(496px,262px)}}
-#hand{animation:hand 26s ease-out infinite}
-@keyframes hand-seen{0.00%{opacity:0}47.69%{opacity:0}48.65%{opacity:1}53.65%{opacity:1}54.62%{opacity:0}70.77%{opacity:0}71.73%{opacity:1}76.73%{opacity:1}77.69%{opacity:0}100.00%{opacity:0}}
-#hand-seen{animation:hand-seen 26s linear infinite}
-@keyframes approve{0.00%{opacity:0}43.85%{opacity:0}44.23%{opacity:1}68.46%{opacity:1}68.85%{opacity:0}100.00%{opacity:0}}
-#approve{animation:approve 26s linear infinite}
-@keyframes pause{0.00%{opacity:1}43.46%{opacity:1}43.85%{opacity:0}68.85%{opacity:0}69.23%{opacity:1}74.62%{opacity:1}75.00%{opacity:0}98.46%{opacity:0}99.23%{opacity:1}100.00%{opacity:1}}
-#pause{animation:pause 26s linear infinite}
-@keyframes resume{0.00%{opacity:0}75.00%{opacity:0}75.38%{opacity:1}98.08%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#resume{animation:resume 26s linear infinite}
-@keyframes r0{0.00%{opacity:0}16.92%{opacity:0}17.88%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#r0{animation:r0 26s linear infinite}
-@keyframes r1{0.00%{opacity:0}39.23%{opacity:0}40.19%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#r1{animation:r1 26s linear infinite}
-@keyframes r2{0.00%{opacity:0}53.08%{opacity:0}54.04%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#r2{animation:r2 26s linear infinite}
-@keyframes r3{0.00%{opacity:0}59.23%{opacity:0}60.19%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#r3{animation:r3 26s linear infinite}
-@keyframes r4{0.00%{opacity:0}84.62%{opacity:0}85.58%{opacity:1}97.50%{opacity:1}98.46%{opacity:0}100.00%{opacity:0}}
-#r4{animation:r4 26s linear infinite}
-@keyframes lights{0.00%{opacity:1}14.62%{opacity:1}15.08%{opacity:0.15}15.54%{opacity:1}16.00%{opacity:0.15}16.46%{opacity:1}36.92%{opacity:1}37.38%{opacity:0.15}37.85%{opacity:1}38.31%{opacity:0.15}38.77%{opacity:1}58.08%{opacity:1}58.54%{opacity:0.15}59.00%{opacity:1}59.46%{opacity:0.15}59.92%{opacity:1}100.00%{opacity:1}}
-#lights{animation:lights 26s linear infinite}
-}
+  text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
 </style>
-<rect x="1" y="1" width="878" height="498" rx="20" fill="#F2F2EE" stroke="#DCDCD4" stroke-width="1"/>
-<text x="30" y="46" font-size="22" font-weight="600" letter-spacing="-.4" fill="#0A0A0A" text-anchor="start" id="c0">Let AI work on your IT infrastructure.</text><text x="30" y="46" font-size="22" font-weight="600" letter-spacing="-.4" fill="#0A0A0A" text-anchor="start" id="c1">The assistant asks. Besfort lets it read.</text><text x="30" y="46" font-size="22" font-weight="600" letter-spacing="-.4" fill="#0A0A0A" text-anchor="start" id="c2">It prepares a change. You approve it.</text><text x="30" y="46" font-size="22" font-weight="600" letter-spacing="-.4" fill="#0A0A0A" text-anchor="start" id="c3">An admin can pause all AI access at any time.</text>
-<rect x="28" y="72" width="300" height="400" rx="16" fill="#fff" stroke="#DCDCD4" stroke-width="1"/>
-<text x="48" y="102" font-size="14" font-weight="500" fill="#4A4A45" text-anchor="start">AI assistant</text>
-<g id="aq"><rect x="82" y="122" width="228" height="40" rx="14" fill="#F2F2EE"/><text x="98" y="147" font-size="16" font-weight="400" fill="#0A0A0A" text-anchor="start">Is Guest Internet logged?</text></g><g id="aa"><text x="48" y="192" font-size="16" font-weight="400" fill="#0A0A0A" text-anchor="start">No, its log is off.</text></g><g id="bq"><rect x="193" y="232" width="117" height="40" rx="14" fill="#F2F2EE"/><text x="208" y="257" font-size="16" font-weight="400" fill="#0A0A0A" text-anchor="start">Turn it on.</text></g><g id="ba"><text x="48" y="302" font-size="16" font-weight="400" fill="#0A0A0A" text-anchor="start">I prepared it. Read it in Besfort</text><text x="48" y="324" font-size="16" font-weight="400" fill="#0A0A0A" text-anchor="start">and approve it there.</text></g><g id="bd"><text x="48" y="356" font-size="16" font-weight="400" fill="#0A0A0A" text-anchor="start">Done.</text></g><g id="dq"><rect x="82" y="122" width="228" height="40" rx="14" fill="#F2F2EE"/><text x="98" y="147" font-size="16" font-weight="400" fill="#0A0A0A" text-anchor="start">Which rules are not used?</text></g><g id="da"><text x="48" y="192" font-size="16" font-weight="400" fill="#0A0A0A" text-anchor="start">AI access is paused.</text></g>
-<g id="ways"><path d="M328 152H390" stroke="#0A0A0A" stroke-width="2"/><path d="M498 152H574" stroke="#0A0A0A" stroke-width="2"/><path d="M646 152H692" stroke="#0A0A0A" stroke-width="2"/></g>
-<g id="one-seen"><circle id="one" cy="152" r="7.5" fill="#C6F432" stroke="#0A0A0A" stroke-width="2"/></g>
-<g id="two-seen"><circle id="two" cy="152" r="7.5" fill="#C6F432" stroke="#0A0A0A" stroke-width="2"/></g>
-<g id="four-seen"><circle id="four" cy="152" r="7.5" fill="#C6F432" stroke="#0A0A0A" stroke-width="2"/></g>
-<g id="three-seen"><circle id="three" cy="152" r="7.5" fill="#C6F432" stroke="#0A0A0A" stroke-width="2"/></g>
-<rect x="548" y="72" width="304" height="200" rx="16" fill="none" stroke="#8A8A82" stroke-width="1" stroke-dasharray="4 4"/><text x="564" y="96" font-size="14" font-weight="500" fill="#4A4A45" text-anchor="start">Your network</text><rect x="574" y="116" width="72" height="72" rx="14" fill="#fff" stroke="#0A0A0A" stroke-width="1.5"/><g transform="translate(582 124) scale(0.875)"><rect width="64" height="64" rx="12" fill="none"/><path d="M14 18H40V33M50 46H24V31" fill="none" stroke="#0A0A0A" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/></g><text x="610" y="222" font-size="16" font-weight="600" fill="#0A0A0A" text-anchor="middle">Relay</text><text x="564" y="254" font-size="14" font-weight="400" fill="#4A4A45" text-anchor="start">Credentials stay here</text>
-<g fill="#0A0A0A"><rect x="690" y="110" width="146" height="26" rx="7"/><rect x="690" y="139" width="146" height="26" rx="7"/><rect x="690" y="168" width="146" height="26" rx="7"/></g><g fill="#4A4A45"><rect x="724" y="118" width="12" height="10" rx="2.5"/><rect x="741" y="118" width="12" height="10" rx="2.5"/><rect x="758" y="118" width="12" height="10" rx="2.5"/><rect x="775" y="118" width="12" height="10" rx="2.5"/><rect x="792" y="118" width="12" height="10" rx="2.5"/><rect x="809" y="118" width="12" height="10" rx="2.5"/><rect x="724" y="147" width="12" height="10" rx="2.5"/><rect x="741" y="147" width="12" height="10" rx="2.5"/><rect x="758" y="147" width="12" height="10" rx="2.5"/><rect x="775" y="147" width="12" height="10" rx="2.5"/><rect x="792" y="147" width="12" height="10" rx="2.5"/><rect x="809" y="147" width="12" height="10" rx="2.5"/><rect x="724" y="176" width="12" height="10" rx="2.5"/><rect x="741" y="176" width="12" height="10" rx="2.5"/><rect x="758" y="176" width="12" height="10" rx="2.5"/><rect x="775" y="176" width="12" height="10" rx="2.5"/><rect x="792" y="176" width="12" height="10" rx="2.5"/><rect x="809" y="176" width="12" height="10" rx="2.5"/></g><g id="lights" fill="#C6F432"><circle cx="708" cy="123" r="4.5"/><circle cx="708" cy="152" r="4.5"/><circle cx="708" cy="181" r="4.5"/></g><text x="763" y="222" font-size="16" font-weight="600" fill="#0A0A0A" text-anchor="middle">Your devices</text>
-<g id="gate"><g transform="translate(388 96) scale(1.75)"><rect width="64" height="64" rx="12" fill="#C6F432" id="tile"/><path d="M14 18H40V33M50 46H24V31" fill="none" stroke="#0A0A0A" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/></g></g><text x="444" y="232" font-size="16" font-weight="600" fill="#0A0A0A" text-anchor="middle">Besfort</text><g id="yes"><g id="yes-in" style="transform-origin:444px 96px"><rect x="381.0" y="81" width="126" height="30" rx="15" fill="#fff" stroke="#0A0A0A" stroke-width="1"/><text x="444" y="101" font-size="15" font-weight="600" fill="#0A0A0A" text-anchor="middle">Read: allowed</text></g></g><g id="done"><g id="done-in" style="transform-origin:444px 96px"><rect x="346.0" y="81" width="196" height="30" rx="15" fill="#fff" stroke="#0A0A0A" stroke-width="1"/><text x="444" y="101" font-size="15" font-weight="600" fill="#0A0A0A" text-anchor="middle">Change: you approved it</text></g></g><g id="off"><g id="off-in" style="transform-origin:444px 96px"><rect x="401.0" y="81" width="86" height="30" rx="15" fill="#0A0A0A" stroke="none" stroke-width="1.5"/><text x="444" y="101" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">Paused</text></g></g>
-<g id="press" style="transform-origin:444px 262px"><rect x="360" y="246" width="168" height="32" rx="16" fill="#fff" stroke="#0A0A0A" stroke-width="1"/><text x="444" y="267" font-size="15" font-weight="600" fill="#0A0A0A" text-anchor="middle" id="approve">Approve this change</text><text x="444" y="267" font-size="15" font-weight="600" fill="#0A0A0A" text-anchor="middle" id="pause">Pause all AI access</text><text x="444" y="267" font-size="15" font-weight="600" fill="#0A0A0A" text-anchor="middle" id="resume">Resume</text></g><g id="hand-seen"><path id="hand" d="M0 0V21L5.4 16.4L9 24.6L13 22.8L9.4 14.8H16.4Z" fill="#0A0A0A" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g>
-<rect x="384" y="296" width="468" height="176" rx="16" fill="#fff" stroke="#DCDCD4" stroke-width="1"/><text x="404" y="326" font-size="16" font-weight="600" fill="#0A0A0A" text-anchor="start">Audit trail</text><g id="r0"><circle cx="409" cy="347.5" r="4" fill="#5F7A00"/><text x="421" y="353" font-size="14" font-weight="500" fill="#0A0A0A" text-anchor="start">Allowed</text><text x="500" y="353" font-size="14" fill="#0A0A0A" class="m">list_firewall_rules</text><text x="836" y="353" font-size="14" font-weight="400" fill="#4A4A45" text-anchor="end"></text></g><g id="r1"><circle cx="409" cy="373.5" r="4" fill="#5F7A00"/><text x="421" y="379" font-size="14" font-weight="500" fill="#0A0A0A" text-anchor="start">Allowed</text><text x="500" y="379" font-size="14" fill="#0A0A0A" class="m">prepare_change</text><text x="836" y="379" font-size="14" font-weight="400" fill="#4A4A45" text-anchor="end"></text></g><g id="r2"><circle cx="409" cy="399.5" r="4" fill="#5F7A00"/><text x="421" y="405" font-size="14" font-weight="500" fill="#0A0A0A" text-anchor="start">Allowed</text><text x="500" y="405" font-size="14" fill="#0A0A0A" class="m">change_sign</text><text x="836" y="405" font-size="14" font-weight="400" fill="#4A4A45" text-anchor="end"></text></g><g id="r3"><circle cx="409" cy="425.5" r="4" fill="#5F7A00"/><text x="421" y="431" font-size="14" font-weight="500" fill="#0A0A0A" text-anchor="start">Allowed</text><text x="500" y="431" font-size="14" fill="#0A0A0A" class="m">change_status</text><text x="836" y="431" font-size="14" font-weight="400" fill="#4A4A45" text-anchor="end"></text></g><g id="r4"><circle cx="409" cy="451.5" r="4" fill="#C2281D"/><text x="421" y="457" font-size="14" font-weight="500" fill="#C2281D" text-anchor="start">Refused</text><text x="500" y="457" font-size="14" fill="#0A0A0A" class="m">get_firewall_rule_hits</text><text x="836" y="457" font-size="14" font-weight="400" fill="#4A4A45" text-anchor="end">paused</text></g>
+<rect x="1" y="1" width="918" height="458" rx="20" fill="#F2F2EE" stroke="#DCDCD4" stroke-width="1.5"/>
+
+<rect x="28" y="24" width="32" height="32" rx="8" fill="#C6F432"/>
+<path d="M35 33H48V40.5" fill="none" stroke="#0A0A0A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 47H40V39.5" fill="none" stroke="#0A0A0A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="47" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#0A0A0A">Let AI work on your IT infrastructure.</text>
+<text x="892" y="46" font-size="13" font-weight="600" fill="#4A4A45" text-anchor="end">Read -&gt; Approve -&gt; Audit</text>
+
+<rect x="28" y="76" width="268" height="252" rx="16" fill="#FFFFFF" stroke="#DCDCD4" stroke-width="1.5"/>
+<text x="48" y="106" font-size="13" font-weight="700" fill="#4A4A45">1. AI ASSISTANT</text>
+<rect x="48" y="122" width="228" height="36" rx="12" fill="#F2F2EE"/>
+<text x="64" y="145" font-size="14" font-weight="500" fill="#0A0A0A">Is Guest Internet logged?</text>
+<text x="48" y="182" font-size="14" font-weight="400" fill="#4A4A45">No, its log is off.</text>
+<rect x="136" y="198" width="140" height="36" rx="12" fill="#F2F2EE"/>
+<text x="154" y="221" font-size="14" font-weight="500" fill="#0A0A0A">Turn it on.</text>
+<text x="48" y="258" font-size="14" font-weight="400" fill="#4A4A45">Prepared. Approve it in</text>
+<text x="48" y="277" font-size="14" font-weight="400" fill="#4A4A45">Besfort to apply.</text>
+<rect x="48" y="290" width="84" height="24" rx="12" fill="#E7F6EC"/>
+<text x="90" y="306" font-size="12" font-weight="700" fill="#15803D" text-anchor="middle">Done</text>
+
+<line x1="296" y1="202" x2="326" y2="202" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="323,195 335,202 323,209" fill="#0A0A0A"/>
+
+<rect x="336" y="76" width="268" height="252" rx="16" fill="#C6F432" stroke="#9AC21C" stroke-width="1.5"/>
+<text x="356" y="106" font-size="13" font-weight="700" fill="#1F240D">2. BESFORT CLOUD</text>
+<text x="356" y="128" font-size="13" font-weight="500" fill="#25261E">Approvals, policy &amp; kill switch</text>
+
+<rect x="356" y="146" width="228" height="44" rx="10" fill="#FFFFFF" stroke="#B7DD2B" stroke-width="1"/>
+<circle cx="376" cy="168" r="8" fill="#15803D"/>
+<path d="M372.5 168l2.5 2.5 5-5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394" y="173" font-size="14" font-weight="600" fill="#0A0A0A">Read: allowed</text>
+
+<rect x="356" y="200" width="228" height="58" rx="10" fill="#0A0A0A"/>
+<text x="470" y="225" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Approve this change</text>
+<text x="470" y="245" font-size="12" font-weight="500" fill="#C6F432" text-anchor="middle">Human sign-off required</text>
+
+<rect x="356" y="270" width="228" height="40" rx="10" fill="#FFFFFF" stroke="#DCDCD4" stroke-width="1"/>
+<rect x="372" y="283" width="4" height="14" rx="2" fill="#0A0A0A"/>
+<rect x="380" y="283" width="4" height="14" rx="2" fill="#0A0A0A"/>
+<text x="396" y="295" font-size="14" font-weight="600" fill="#0A0A0A">Pause all AI access</text>
+
+<line x1="604" y1="202" x2="634" y2="202" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="631,195 643,202 631,209" fill="#0A0A0A"/>
+
+<rect x="644" y="76" width="248" height="252" rx="16" fill="#FFFFFF" stroke="#DCDCD4" stroke-width="1.5"/>
+<text x="664" y="106" font-size="13" font-weight="700" fill="#4A4A45">3. YOUR NETWORK</text>
+
+<rect x="664" y="126" width="208" height="72" rx="12" fill="#F2F2EE" stroke="#DCDCD4" stroke-width="1"/>
+<text x="682" y="156" font-size="16" font-weight="700" fill="#0A0A0A">Besfort Relay (MIT)</text>
+<text x="682" y="178" font-size="13" font-weight="500" fill="#4A4A45">Credentials stay local</text>
+
+<line x1="768" y1="198" x2="768" y2="220" stroke="#0A0A0A" stroke-width="2"/>
+<polygon points="762,218 768,228 774,218" fill="#0A0A0A"/>
+
+<rect x="664" y="230" width="208" height="78" rx="12" fill="#0A0A0A"/>
+<rect x="682" y="250" width="172" height="14" rx="4" fill="#2A2A27"/>
+<circle cx="692" cy="257" r="3" fill="#C6F432"/>
+<rect x="682" y="272" width="172" height="14" rx="4" fill="#2A2A27"/>
+<circle cx="692" cy="279" r="3" fill="#C6F432"/>
+<text x="768" y="302" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Firewalls, network &amp; backups</text>
+
+<rect x="28" y="346" width="864" height="86" rx="16" fill="#FFFFFF" stroke="#DCDCD4" stroke-width="1.5"/>
+<text x="48" y="374" font-size="13" font-weight="700" fill="#4A4A45">4. AUDIT TRAIL</text>
+<text x="872" y="374" font-size="12" font-weight="500" fill="#4A4A45" text-anchor="end">Every read, proposal, and approval recorded</text>
+
+<rect x="48" y="388" width="194" height="28" rx="8" fill="#E7F6EC"/>
+<text x="60" y="406" font-size="12" font-weight="700" fill="#15803D">Allowed</text>
+<text x="118" y="406" font-size="11.5" font-weight="500" fill="#0A0A0A" class="mono">list_fw_rules</text>
+
+<rect x="256" y="388" width="198" height="28" rx="8" fill="#E7F6EC"/>
+<text x="268" y="406" font-size="12" font-weight="700" fill="#15803D">Allowed</text>
+<text x="326" y="406" font-size="11.5" font-weight="500" fill="#0A0A0A" class="mono">prepare_change</text>
+
+<rect x="468" y="388" width="194" height="28" rx="8" fill="#C6F432"/>
+<text x="480" y="406" font-size="12" font-weight="700" fill="#0A0A0A">Signed</text>
+<text x="530" y="406" font-size="11.5" font-weight="600" fill="#0A0A0A" class="mono">change_sign</text>
+
+<rect x="676" y="388" width="196" height="28" rx="8" fill="#E7F6EC"/>
+<text x="688" y="406" font-size="12" font-weight="700" fill="#15803D">Applied</text>
+<text x="744" y="406" font-size="11.5" font-weight="500" fill="#0A0A0A" class="mono">change_status</text>
 </svg>
